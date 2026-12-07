@@ -1,4 +1,6 @@
 Day 11 — Overfitting, Underfitting, Bias, Variance & Regularization
+
+
 Goal: Understand why a model can perform well on training data but poorly on new data, learn how to diagnose this, and practise ways to improve generalization.
 
 This guide covers every topic from Day 11 with plain-language explanations, examples, Python code, exercises, and a suggested workflow.

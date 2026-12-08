@@ -1,8 +1,5 @@
 Day 11 — Overfitting, Underfitting, Bias, Variance & Regularization
 
-
-Goal: Understand why a model can perform well on training data but poorly on new data, learn how to diagnose this, and practise ways to improve generalization.
-
 This guide covers every topic from Day 11 with plain-language explanations, examples, Python code, exercises, and a suggested workflow.
 1. What does it mean for a model to generalize?
 A machine learning model learns patterns from a training set. We want it to make good predictions on examples it has never seen.
